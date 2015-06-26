@@ -6,7 +6,12 @@ Redis and mongo load on 1.2k RPM:
     instantaneous_ops_per_sec:1494
 
     insert query update delete getmore command % dirty % used flushes vsize  res qr|qw ar|aw netIn netOut conn     time
-       120   183     89     13       0   312|0    11.0   72.0       0  3.8G 3.6G   0|0   1|0  296k   109k   62 01:21:17
+       116   197    105     17       0   268|0     4.3   72.1       0  3.8G 3.6G   0|0   1|0  297k   104k   62 01:22:30
+       113   196    102     12       0   262|0     4.7   72.1       0  3.8G 3.6G   0|0   1|0  301k   110k   62 01:22:31
+       128   166     78      9       0   232|0     5.0   72.2       0  3.8G 3.6G   0|0   1|0  353k   100k   62 01:22:32
+       123   200    114      5       0   254|0     5.3   72.2       0  3.8G 3.6G   0|0   1|0  345k   112k   62 01:22:33
+       100   204    117      3       0   248|0     5.5   72.2       0  3.8G 3.6G   0|0   1|0  274k   109k   62 01:22:34
+
 
     
 
