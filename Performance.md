@@ -1,6 +1,6 @@
 I use mongo-3.0.4 on top of XFS. Mmaps will fuck up your I/O on 3M+ matches, so i recommend to use wiredTrigger. Recommended FS for mongo is XFS or at least ext4. Workers use Redis very active , mostly for semaphores, queues and stats.
 
-Small reference point for performance issues. My instance (it's actually just my desktop) has i3-2120 CPU, 24GB RAM and ultimately slow storage (raidz1 of WD Reds with zvol/XFS). It can handle ~1.2k API request per minute with 70 workers. Workers are bonded with: Network > CPU > RAM > IO.
+Small reference point for performance issues. My instance (it's actually just my desktop) has i3-2120 CPU, 24GB RAM and ultimately slow storage (raidz1 of WD Reds with zvol/XFS). It can handle ~1.2k API request per minute with 70 workers. Workers are bounded with: Network > CPU > RAM > IO.
 
 Redis and mongo load on 1.2k RPM:
 
